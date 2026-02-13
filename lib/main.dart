@@ -431,6 +431,7 @@ class AboutPage extends StatelessWidget {
             ),
           ),
           const Text("Version 1.0.0", style: TextStyle(color: Colors.black26)),
+          const Text("made by yoseph Sisay", style: TextStyle(color: Colors.black26)),
         ],
       ),
     );
